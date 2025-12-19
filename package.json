@@ -1,0 +1,15 @@
+{
+  "name": "riverside-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Riverside.fm API client",
+  "main": "riverside.ts",
+  "scripts": {
+    "example": "npx tsx --env-file=.env example.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
